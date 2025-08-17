@@ -6,13 +6,17 @@
     "cra-template-typescript": "1.2.0",
     "react": "^18",
     "react-dom": "^18",
-    "react-scripts": "5.0.1"
+    "react-router-dom": "^7.8.1",
+    "react-scripts": "5.0.1",
+    "tailwindcss": "3.4.1"
+
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "dev": "tailwindcss -i CSS/styles.css -o CSS/styles_dist.css -w"
   },
   "eslintConfig": {
     "extends": [
