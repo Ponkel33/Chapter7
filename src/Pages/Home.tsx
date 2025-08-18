@@ -1,17 +1,9 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
+import { Post } from '../Types/Posts';
 
-type Post = {
-    id: number;
-    title: string;
-    thumbnailUrl: string;
-    createdAt: string;
-    categories: string[];
-    content: string;
-}
-
-export const Home = () => {
+export const Home: React.FC = () => {
   const [posts, setPosts] = useState<Post[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
 

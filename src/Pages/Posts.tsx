@@ -1,26 +1,16 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
 import { useState, useEffect } from 'react';
-
-
-type Post = {
-  id: number;
-  title: string;
-  thumbnailUrl: string;
-  createdAt: string;
-  categories: string[];
-  content: string;
-}
+import { Post } from '../Types/Posts';
 
 type response = {
   message: string;
   post: Post;
 }
 
-
-export const Posts = () => {
+export const Posts: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const [post, setPost] = useState<Post>();
+  const [post, setPost] = useState<Post | null>(null);
   const [loading, setLoading] = useState<boolean>(true)
 
   useEffect(() => {
